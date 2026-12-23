@@ -217,6 +217,8 @@
 
 ## 🗺️ Lab Topology
 
+![Network topology](images/topology.png)
+
 ```
           ┌──────────────────────── AS 10 ────────────────────────┐
           │                      ┌────────┐                        │
@@ -489,6 +491,22 @@ Same topology, three different ways to steer the path for `192.168.1.0/24` on R3
 ## 🧰 Skills Demonstrated
 
 `BGP` · `BGP Local Preference` · `BGP Path Attributes` · `Best-Path Selection` · `EBGP` · `IBGP Full Mesh` · `Traffic Engineering` · `BGP RIB-Failure` · `Route-Maps` · `Cisco IOS` · `GNS3` · `Routing Table Analysis` · `Network Troubleshooting` · `Network Documentation`
+
+---
+
+## 📸 Screenshots
+
+**R3 IP BGP**
+
+![R3 IP BGP](images/01-r3-ip-bgp.png)
+
+**R4 configuration**
+
+![R4 configuration](images/02-r4-configuration.png)
+
+**R3 IP BGP**
+
+![R3 IP BGP](images/03-r3-ip-bgp.png)
 
 ---
 
